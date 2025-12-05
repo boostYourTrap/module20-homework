@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="media.css">
+  <title>Document</title>
+</head>
+
+<body>
+  <!-- ============================= HEADER SECTION ================================= -->
+  <header class="header">
+    <div class="container">
+      <!-- === logo ===  -->
+      <div class="header__logo">IC "REPAIR DESIGN PROJECT</div>
+
+      <!-- === Navigation === -->
+      <nav class="nav">
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">PROJECTS</a></li>
+          <li><a href="#">MEASUREMENT</a></li>
+          <li><a href="#">TEAM</a></li>
+          <li><a href="#">REVIEWS</a></li>
+          <li><a href="#">CONTACTS</a></li>
+        </ul>
+      </nav>
+
+      <!-- === Contacts ===  -->
+      <div class="header__contacts">
+        <a class="phone" href="tel:+79287683239">+7 (928) 768-32-39</a>
+        <button class="btn btn--yellow">REQUEST A CALL</button>
+      </div>
+    </div>
+  </header>
+  <!-- ============================================================================== -->
+
+  <!-- ================================== MAIN SECTION ============================== -->
+  <main>
+    <!-- ============ HERO SECTION =============== -->
+    <section class="hero">
+      <div class="container">
+        <!-- Hero main title  -->
+        <h1 class="hero__title">
+          TURNKEY REPAIR IN THE
+          <br>
+          CITY OF
+          <span>ROSTOV-ON-DON</span>
+        </h1>
+
+        <!-- Hero subtitle / description  -->
+        <p class="hero__text">
+          Get ready-made turnkey repairs on time
+          <br>
+          with work time saving up to 45 days and 20% from <br> cost of
+          materials due to the organization of work
+        </p>
+
+        <!-- Hero action buttons -->
+        <div class="hero__buttons">
+          <button class="btn btn--yellow hero-btn">CALCULATE THE COST</button>
+          <button class="btn btn--outline hero-btn">SUBMIT YOUR APPLICATION</button>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================= -->
+
+    <!-- ========== PROJECTS SECTION ============= -->
+    <section class="projects">
+      <div class="projects__content">
+        <!-- Left side (INFO) -->
+        <div class="projects__info">
+          <!-- Section titile  -->
+          <h2 class="projects__title">COMPLETED <br> PROJECTS</h2>
+
+          <!-- Section description -->
+          <p class="projects__desc">
+            Only a small part of the work performed by our company is
+            presented on the site. For 14 years in the construction market we
+            have made happy more than 1000 families.
+          </p>
+
+          <!-- Projects details (grid 2×2) -->
+          <div class="projects__details">
+            <!-- Single detail item -->
+            <div class="projects__detail">
+              <h3 class="projects__detail-title">CITY:</h3>
+              <p class="projects__detail-text">
+                Rostov-on-Don <br> LCD Admiral
+              </p>
+            </div>
+
+            <!-- Single detail item -->
+            <div class="projects__detail">
+              <h3 class="projects__detail-title">APARTMENT AREA:</h3>
+              <p class="projects__detail-text">81²</p>
+            </div>
+
+            <!-- Single detail item -->
+            <div class="projects__detail">
+              <h3 class="projects__detail-title">REPAIR TIME:</h3>
+              <p class="projects__detail-text">3.5 months</p>
+            </div>
+
+            <!-- Single detail item -->
+            <div class="projects__detail">
+              <h3 class="projects__detail-title">REPAIR COST:</h3>
+              <p class="projects__detail-text">Upon request</p>
+            </div>
+          </div>
+
+          <!-- === PROJECT NAVIGATION (arrows + dots) ===  -->
+          <div class="projects__paginations">
+            <!-- Left arrow -->
+            <button class="projects__arrow projects__arrow--left">
+              &#8592;
+            </button>
+
+            <!-- Dots navigation  -->
+            <div class="projects__dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+
+            <!-- Right arrow  -->
+            <button class="projects__arrow projects__arrow--right">
+              &#8594;
+            </button>
+          </div>
+        </div>
+
+        <!-- Right side (GALLERY) -->
+        <div class="projects__gallery">
+          <!-- Tabs navigation  -->
+          <div class="projects__tabs">
+            <span class="projects__tab projects__tab--active">ROSTOV-ON-DON, ADMIRAL</span>
+            <span class="projects__tab">SOCHI THIEVES</span>
+            <span class="projects__tab">ROSTOV-ON-DON PATRIOTIC</span>
+          </div>
+
+          <!-- Projects image  -->
+          <div class="projects__image">
+            <img src="images/project-admiral.png" alt="Rostov-on-Don Apartment">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================= -->
+
+    <!-- ========== ONLINE CONTROL SECTION ======= -->
+    <section class="control">
+      <div class="container">
+        <!-- Control title (svg icon) -->
+        <div class="control__title">
+          <h2> <img src="images/online-control.svg" alt="Online control title"> </h2>
+        </div>
+
+        <!-- Control video block -->
+        <div class="control__video">
+          <div class="control__video-wrapper control__video-wrapper--styled">
+            <img src="images/video-preview.png" alt="Video preview" class="control__video-bg">
+            <button class="control__play">
+              <img src="images/icon-play.svg" alt="Play button">
+            </button>
+          </div>
+        </div>
+
+        <!-- Control description & form block -->
+        <div class="control__form">
+          <p class="control__text">
+            At each facility, a camera is installed that broadcasts the
+            progress of work on the clock. At any time, you can go to our
+            website and monitor the progress of work in your apartment. You
+            can watch the live broadcast from one of our facilities! Leave a
+            request below and you will receive a link to the broadcast.
+          </p>
+
+          <form class="form" action="#">
+            <div class="control__fields">
+              <div class="control__group">
+                <label for="control-name">Name</label>
+                <input type="text" id="control-name" placeholder="What is your name:" required>
+              </div>
+
+              <div class="control__group">
+                <label for="control-phone">Phone</label>
+                <input type="tel" id="control-phone" placeholder="Your phone number:" required>
+              </div>
+
+              <button class="btn btn--yellow control__submit" type="submit">Submit</button>
+            </div>
+
+            <label class="control__checkbox">
+              <input type="checkbox" checked>
+              <span>I agree to the processing of personal data</span>
+            </label>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================= -->
+
+    <!-- ======== TYPES OF REPAIR SECTION ======== -->
+    <section class="types">
+      <div class="container">
+        <!-- Section title as SVG  -->
+        <h2 class="types__title">TYPES OF REPAIR</h2>
+        <div class="types__icon">
+          <img src="images/TYPES-OF-REPAIR.svg" alt="TYPES-OF-REPAIR">
+        </div>
+
+        <!-- Cards wrapper  -->
+        <div class="types__cards">
+          <!-- Card 1  -->
+          <div class="type-card">
+            <img src="images/repair1.jpg" alt="Redecorating" class="type-card__img">
+            <div class="type-card__content">
+              <h3 class="type-card__title">Redecorating</h3>
+              <ul class="type-card__list">
+                <li>Dismantling of old coatings</li>
+                <li>Wallpapering</li>
+                <li>Painting walls and ceilings</li>
+                <li>Laying flooring</li>
+                <li>Replacing plumbing</li>
+                <li>Replacing sockets and switches</li>
+                <li>Replacing doors</li>
+              </ul>
+              <button class="btn btn--yellow type-card__btn">
+                FROM 900 RUB / M²
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="type-card">
+            <img src="images/repair2.jpg" alt="Overhaul" class="type-card__img">
+            <div class="type-card__content">
+              <h3 class="type-card__title">Overhaul</h3>
+              <ul class="type-card__list">
+                <li>Dismantling of old coatings</li>
+                <li>Wallpapering</li>
+                <li>Painting walls and ceilings</li>
+                <li>Laying flooring</li>
+                <li>Replacing plumbing</li>
+                <li>Replacing sockets and switches</li>
+                <li>Replacing doors</li>
+              </ul>
+              <button class="btn btn--yellow type-card__btn">
+                FROM 1800 RUB / M²
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="type-card">
+            <img src="images/repair3.jpg" alt="Designer Repair" class="type-card__img">
+            <div class="type-card__content">
+              <h3 class="type-card__title">Designer Repair</h3>
+              <ul class="type-card__list">
+                <li>Dismantling of old coatings</li>
+                <li>Wallpapering</li>
+                <li>Painting walls and ceilings</li>
+                <li>Laying flooring</li>
+                <li>Replacing plumbing</li>
+                <li>Replacing sockets and switches</li>
+                <li>Replacing doors</li>
+              </ul>
+              <button class="btn btn--yellow type-card__btn">
+                FROM 4000 RUB / M²
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================= -->
+
+    <!-- ============= MEASUREMENT SECTION ======= -->
+    <section class="measurement">
+      <div class="container measurement__container">
+        <!-- Left side: Steps list  -->
+        <div class="measurement__steps">
+          <div class="step">
+            <div class="step__number">01</div>
+            <p class="step__text">
+              Our specialist will arrive for measurements per day contact, or
+              appoint a date convenient for you
+            </p>
+          </div>
+          <div class="step">
+            <div class="step__number">02</div>
+            <p class="step__text">Free metering</p>
+          </div>
+          <div class="step">
+            <div class="step__number">03</div>
+            <p class="step__text">Free consultation</p>
+          </div>
+          <div class="step">
+            <div class="step__number">04</div>
+            <p class="step__text">
+              Get a cost estimate and the timing of your future repairs
+            </p>
+          </div>
+        </div>
+
+        <!-- Rigth side: Form  -->
+        <div class="measurement__form">
+          <h3 class="measurement__title">
+            Leave a request for free <br> departure of the measurer
+          </h3>
+          <form class="form" action="#">
+            <div class="measurement__group">
+              <label for="measurement-name">Name</label>
+              <input type="text" id="measurement-name" placeholder="What is your name:">
+            </div>
+
+            <div class="measurement__group">
+              <label for="measurement-phone">Phone</label>
+              <input type="tel" id="measurement-phone" placeholder="Your phone number:">
+            </div>
+
+            <div class="measurement__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="Your email:">
+            </div>
+
+            <div class="measurement__checkbox">
+              <input type="checkbox" id="agree" checked>
+              <label for="agree">
+                I agree to the processing of personal data
+              </label>
+            </div>
+
+            <button class="btn btn--yellow measurement-btn" type="submit">
+              CALL THE MEASURER
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="icon-help">
+        <img src="images/help-save.svg" alt="">
+        <p class="icon-help__text">
+          Help save 10 - 20% of the <br> cost materials
+        </p>
+      </div>
+    </section>
+    <!-- ======================================== -->
+
+    <!-- ============ OUR CLIENTS SECTION ======= -->
+    <section class="clients">
+      <div class="container clients__container">
+        <!-- ==== Header ==== -->
+        <div class="clients__header">
+          <h2 class="clients__title">OUR CLIENTS</h2>
+
+          <div class="clients__icon">
+            <img src="images/Hadshake.svg" alt="Handshake icon">
+          </div>
+
+          <p class="clients__subtitle">
+            80% of our customers recommend us to their <br> friends and family.
+          </p>
+        </div>
+
+        <!-- =========== CLIENTS GRID ========  -->
+        <div class="clients__grid">
+          <!-- === Client 1 === -->
+          <div class="client">
+            <div class="client__header">
+              <img src="images/Client1.png" alt="Fedosova Maria Konstantinovna" class="client__photo">
+              <h3 class="client__name">Fedosova Maria Konstantinovna</h3>
+            </div>
+
+            <p class="client__text">
+              I want to thank the guys for their work we put your shower part
+              in repair. I am very grateful that i referred to the repair as
+              to my own great thanks. I express the project to georgia for its
+              professionalism and approach
+            </p>
+            <p class="client__text">
+              The repair process was turned out in terms faster than
+              anticipated team mobile and professional works Performed
+              qualitatively without comments quality satisfied prices
+              democratic i recommend these masters
+            </p>
+            <div class="client__stats">
+              <div class="client__stat">
+                <img src="images/icon-area.svg" alt="Area icon">
+                <span>40m²</span>
+              </div>
+              <div class="client__stat">
+                <img src="images/icon-calendar.svg" alt="Calendar icon">
+                <span>48 days</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- === Client 2 ===  -->
+          <div class="client">
+            <div class="client__header">
+              <img src="images/Client2.png" alt="Afanasyev Sergey Alexandrovich" class="client__photo">
+              <h3 class="client__name">Afanasyev Sergey Alexandrovich</h3>
+            </div>
+
+            <p class="client__text">
+              I want to thank the guys for their work we put your shower part
+              in repair. I am very grateful that i referred to the repair as
+              to my own great thanks. I express the project to georgia for its
+              professionalism and approach
+            </p>
+
+            <p class="client__text">
+              The repair process was turned out in terms faster than
+              anticipated team mobile and professional works Performed
+              qualitatively without comments quality satisfied prices
+              democratic i recommend these masters
+            </p>
+
+            <div class="client__stats">
+              <div class="client__stat">
+                <img src="images/icon-area.svg" alt="Area icon">
+                <span>90m²</span>
+              </div>
+              <div class="client__stat">
+                <img src="images/icon-calendar.svg" alt="Calendar icon">
+                <span>128 days</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- === Client 3 === -->
+          <div class="client">
+            <div class="client__header">
+              <img src="images/Client3.png" alt="Kiriev Egor Leonidovich" class="client__photo">
+              <h3 class="client__name">Kiriev Egor Leonidovich</h3>
+            </div>
+
+            <p class="client__text">
+              I want to thank the guys for their work we put your shower part
+              in repair. I am very grateful that i referred to the repair as
+              to my own great thanks. I express the project to georgia for its
+              professionalism and approach
+            </p>
+            <p class="client__text">
+              The repair process was turned out in terms faster than
+              anticipated team mobile and professional works Performed
+              qualitatively without comments quality satisfied prices
+              democratic i recommend these masters
+            </p>
+            <div class="client__stats">
+              <div class="client__stat">
+                <img src="images/icon-area.svg" alt="Area icon">
+                <span>56 m2²</span>
+              </div>
+              <div class="client__stat">
+                <img src="images/icon-calendar.svg" alt="Calendar icon">
+                <span>86 days</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======================================== -->
+  </main>
+  <!-- ============================================================================== -->
+
+  <!-- ================================= FOOTER SECTION ============================= -->
+  <footer class="footer">
+    <section class="footer__form-section">
+      <div class="footer__form-container">
+        <!-- === FORM TITLE ===  -->
+        <h2 class="footer__form-title">HAVE ANY QUESTIONS ?</h2>
+
+        <!-- === FORM WRAPPER === -->
+        <form class="footer__form" action="#">
+          <!-- === ROW 1: NAME + PHONE === -->
+          <div class="footer__form-row">
+            <!--  Name input   -->
+            <div class="footer__input-group">
+              <label for="user-name">Name</label>
+              <input type="text" id="user-name" placeholder="What is your name">
+            </div>
+
+            <!--  Phone input   -->
+            <div class="footer__input-group">
+              <label for="user-phone">Phone</label>
+              <input type="tel" id="user-phone" placeholder="Your phone number">
+            </div>
+          </div>
+
+          <!-- === ROW 2:Question field ===  -->
+          <div class="footer__input-group footer__input-group--full">
+            <label for="user-question">Question</label>
+            <input type="text" id="user-question" placeholder="I want to know:">
+          </div>
+
+          <!-- === CHECKBOX ROW ===  -->
+          <div class="footer__checkbox-wrapper">
+            <!--  Checkbox   -->
+            <input type="checkbox" id="policy" checked>
+
+            <label for="policy">
+              I agree to the processing of personal data
+            </label>
+          </div>
+
+          <!-- === SUBMIT BUTTON ===  -->
+          <button class="btn footer__submit-btn" type="submit">SUBMIT</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==== FOOTER CONTACT INFO ===  -->
+    <div class="footer__contact-section">
+      <div class="footer__contact-container">
+        <!--  Contact text   -->
+        <div class="footer__contact-text">
+          ROSTOV-ON-DON, NANSEN ST., 239 SHOPPING CENTER <br> DECORUM TEL +7
+          (928) 768 32 29
+        </div>
+
+        <!--  Social icons   -->
+        <div class="footer__socials">
+          <!--  Email icon   -->
+          <a class="footer__social-link" href="#">
+            <img src="images/email-icon.svg" alt="email icon">
+          </a>
+
+          <!--  Instagram icon   -->
+          <a class="footer__social-link" href="#">
+            <img src="images/instagram-icon.svg" alt="instagram icon">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- === MAP BLOCK ===  -->
+    <div class="footer__map-section">
+      <div class="footer__map-container">
+        <!--  Map wrapper   -->
+        <div class="footer__map-wrapper">
+          <img src="images/Map.png" alt="map">
+        </div>
+      </div>
+    </div>
+
+    <!-- === FOOTER NAVIGATION ===  -->
+    <div class="footer__nav-section">
+      <div class="footer__nav-container">
+        <a class="footer__yellow-text" href="#">IC "REPAIR DESIGN PROJECT</a>
+
+        <nav class="footer__nav">
+          <a class="footer__yellow-text" href="#">HOME</a>
+          <a href="#">PROJECTS</a>
+          <a href="#">MEASUREMENT</a>
+          <a href="#">TEAM</a>
+          <a href="#">REVIEWS</a>
+          <a href="#">CONTACTS</a>
+        </nav>
+
+        <div class="footer__right-group">
+          <a class="footer__nav-phone footer__yellow-text" href="tel:+79287683239">
+            +7 (928) 768-32-39
+          </a>
+          <button class="btn  btn--yellow footer__call-btn">REQUEST A CALL</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- ============================================================================== -->
+</body>
+
+</html>

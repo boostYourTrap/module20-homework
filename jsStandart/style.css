@@ -1,0 +1,1578 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, sans-serif;
+  background-color: #fff;
+}
+
+html {
+  font-size: 10px;
+}
+
+/* ====================== HEADER BASE STYLES ================================ */
+.header {
+  background-color: #131313;
+  display: flex;
+  align-items: center;
+  min-height: 8.3rem;
+}
+
+.header .container {
+  /* max-width: 125.6rem; */
+  margin: 0 auto;
+  padding: 0 1.5vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  /* min-height: 3.7rem; */
+  width: 87.3%;
+  gap: 6rem;
+}
+
+/* === Logo ===  */
+.header__logo {
+  color: #e3b873;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  /* margin-left: -95px; */
+}
+
+/* === Navigation === */
+.nav ul {
+  display: flex;
+  gap: 3.18vw;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 1.1rem;
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 400;
+}
+
+.nav a:hover {
+  color: #e3b873;
+}
+
+/* === Contacts ===  */
+.header__contacts {
+  display: flex;
+  align-items: center;
+  gap: 3.045vw;
+}
+
+.phone {
+  color: #e3b873;
+  font-size: 1.1rem;
+  text-decoration: underline;
+}
+
+/* === Button styles === */
+.btn {
+  height: 3.7rem;
+  width: 16.1rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn--yellow {
+  background-color: #e3b873;
+  color: #fff;
+  border: none;
+  box-shadow: 0 5px 15px rgb(227 184 115 / 30%);
+}
+
+.btn--yellow:hover {
+  background-color: #d5a55f;
+  transform: translateY(-2px);
+}
+
+/* ================================================================================= */
+
+/* ====================================== HERO SECTION ============================  */
+.hero {
+  position: relative;
+  background: url("images/hero-bg.jpg") center/cover no-repeat;
+  min-height: 70.7rem;
+  display: flex;
+  align-items: center;
+}
+
+/* === Overlay effect ===  */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0 0 0 / 70%);
+  z-index: 1;
+  opacity: 0;
+  animation: fade-in 1.5s ease forwards;
+}
+
+/* === Hero container ===  */
+.hero .container {
+  position: relative;
+  z-index: 2;
+  max-width: 67.6rem;
+  margin-left: 13.4rem;
+  height: 30.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* === Hero title ===  */
+.hero__title {
+  font-size: 4rem;
+  font-weight: 400;
+  line-height: 133%;
+  text-transform: uppercase;
+  margin-bottom: 1.9rem;
+  color: #fff;
+  opacity: 0.9;
+  animation-delay: 0.5s;
+}
+
+/* === Highlighted part of title === */
+.hero__title span {
+  color: #e3b873;
+}
+
+/* === Hero text === */
+.hero__text {
+  font-size: 2.2rem;
+  line-height: 164%;
+  margin-bottom: 4rem;
+  font-family: "Nunito Sans", sans-serif;
+
+  /* color: #fff; */
+  color: rgb(255 255 255 / 100%);
+  font-weight: 400;
+  letter-spacing: 0;
+  opacity: 0.9;
+  animation-delay: 1s;
+}
+
+/* === Buttons container === */
+.hero__buttons {
+  display: flex;
+  gap: 2rem;
+  opacity: 0;
+  animation: fade-in 1s ease forwards;
+  animation-delay: 1.5s;
+
+}
+
+/* === Hero buttons base styles ===  */
+
+/* Shared button styles inside hero section  */
+.hero-btn {
+  text-align: center;
+  font-family: "Nunito Sans", sans-serif;
+  border: 1px solid rgb(255 255 255 / 100%);
+  font-weight: 400;
+  font-size: 11px;
+  height: 51px;
+  min-width: 207px;
+  color: #fff;
+}
+
+/* === Secondary button (transparent with border) ===  */
+.btn--outline {
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.btn--outline:hover {
+  background-color: rgb(255 255 255 / 10%);
+  transform: translateY(-2px);
+}
+
+/* === Animations === */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Sequential fade-in for elements === */
+
+/* ================================================================================================= */
+
+/* =================================================== PROJECTS SECTION ===============================  */
+.projects {
+  background-color: #131313;
+  color: #fff;
+  padding: 100px 0 41.472rem;
+
+  /* padding-top: 100px; */
+
+  /* padding-bottom: 500px; */
+  display: grid;
+  place-items: center;
+  width: 100%;
+
+  /* height: 48.20rem; */
+
+  /* justify-content: center; */
+
+  /* text-align: center; */
+
+  /* align-items: center; */
+}
+
+/* Flex layout: info (left) + gallery (right) */
+.projects__content {
+  display: flex;
+  justify-content: center;
+  width: 80.814%;
+
+  /* flex: 1; */
+
+  /* margin-left: 300px; */
+
+  /* padding: 0 15px; */
+  gap: 60px;
+
+  /* height: 48.20rem; */
+}
+
+/* Left side  */
+.projects__info {
+  max-width: 37.7%;
+  height: 48.2rem;
+}
+
+/* Projects title  */
+.projects__title {
+  font-family: "Yeseva One", sans-serif;
+  font-size: 2.7rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #e3b873;
+  margin-bottom: 3.4rem;
+  text-transform: uppercase;
+}
+
+/* Project description */
+.projects__desc {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 1.4rem;
+  color: #fff;
+  line-height: 191%;
+  margin-bottom: 4.2rem;
+  opacity: 0.9;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+/* Project details grid (2×2 layout) */
+.projects__details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3.4rem 2.9rem;
+  margin-bottom: 8rem;
+}
+
+/* Individual detail item  */
+.projects__detail-title {
+  font-family: "Yeseva One", serif;
+  font-size: 1.8rem;
+  color: #e3b873;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.projects__detail-text {
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 1.3rem;
+  line-height: 164%;
+  color: #fff;
+  opacity: 0.85;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+/* Project navigation  */
+.projects__paginations {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+
+  /* margin-top: 8rem; */
+}
+
+/* Arrows style  */
+.projects__arrow {
+  background: none;
+  border: none;
+  color: #e3b873;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.projects__arrow:hover {
+  opacity: 0.6;
+}
+
+/* Dots container  */
+.projects__dots {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Single dot  */
+.projects__dots .dot {
+  width: 10px;
+  height: auto;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background: #ffffff50;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.dot:hover {
+  background: #fff;
+}
+
+/* Active dot  */
+.projects__dots .dot.active {
+  background-color: #fff;
+}
+
+/* ========= RIGHT SIDE (GALLERY) =============  */
+.projects__gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 48.2rem;
+
+  /* max-width: 62.3%; */
+
+  /* width: auto; */
+
+  /* flex: 1; */
+  position: relative;
+}
+
+/* Tabs container  */
+.projects__tabs {
+  display: flex;
+  gap: 6.05rem;
+
+  /* margin-bottom: 2rem; */
+  position: absolute;
+  top: -5.404rem;
+  left: 0;
+}
+
+/* Single tab button  */
+.projects__tab {
+  background: none;
+  font-family: "Yeseva One", serif;
+  font-size: 1.4rem;
+  text-transform: uppercase;
+
+  /* color: #ffffff50; */
+  color: rgb(255 255 255 / 30%);
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Underline for active tab  */
+.projects__tab--active {
+  border-bottom: 2px solid #e3b873;
+  color: rgb(227 184 115 / 100%);
+}
+
+/* Project image  */
+.project__image {
+  width: 67.9rem;
+
+  /* height: 48.20rem; */
+  height: 48.2rem;
+  box-shadow: 0 20px 50px rgb(0 0 0 / 15%);
+}
+
+/* Image inside container  */
+.projects__image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 2px;
+}
+
+/* ========================================================================================================== */
+
+/* ==================================================  ONLINE CONTROLE SECTION =============================== */
+.control {
+  background-color: #fff;
+  text-align: center;
+
+  /* padding:  1 0; */
+  padding-top: 1px;
+  position: relative;
+  overflow: visible;
+
+  /* margin-top: -400px; */
+
+  /* transform: translateY(-50%); */
+
+  /* transform: translateY(-400px); */
+}
+
+/* Control title (svg icon)  */
+.control__title {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3rem;
+  margin-top: -32.5rem;
+
+  /* margin-top: clamp(-32.5rem, -25rem -17rem); */
+
+  /* margin-top: clamp(-32.5rem, calc(-17rem - 30vw), -17rem); */
+  z-index: 3;
+}
+
+.control__title img {
+  width: 200px;
+  height: auto;
+  display: block;
+}
+
+/* Control video block */
+.control__video {
+  /* position: relative; */
+
+  /* display: inline-block; */
+
+  /* display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 5px; */
+
+  /* overflow: visible; */
+
+  /* box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25); */
+
+  /* z-index: 2; */
+
+  /* margin-top: -320px; */
+
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+
+  /* transform: translateY(-75%) */
+}
+
+.control__video-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.control__video-wrapper--styled {
+  border-radius: 5px;
+  box-shadow: 0 20px 40px rgb(0 0 0 / 25%);
+  background: #000;
+}
+
+.control__video-bg {
+  width: 100%;
+  max-width: 817px;
+  height: auto;
+  display: block;
+  border-radius: 5px;
+}
+
+/* Play button centered over image  */
+.control__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1);
+  background: none;
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+  opacity: 0.9;
+  border: none;
+}
+
+.control__play:hover {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+
+.control__play img {
+  width: 15rem;
+  height: auto;
+  aspect-ratio: 1/1;
+  display: block;
+
+  /* background-color: black; */
+
+  /* color: b
+    lack; */
+}
+
+/* Control form block  */
+.control__form {
+  background-color: #fff;
+  color: #131313;
+  text-align: center;
+  padding: 98px 0 60px;
+
+  /* margin-top: 100px; */
+
+  /* margin-top: -120px; */
+  position: relative;
+  z-index: 1;
+}
+
+.control__text {
+  max-width: 60rem;
+  margin: 0 auto 40px;
+  font-size: 1.6rem;
+  line-height: 1.7;
+  color: #131313;
+}
+
+/* Form styles  */
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.724rem;
+}
+
+.control__fields {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4.9rem;
+  flex-wrap: wrap;
+}
+
+.control__group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.control__group label {
+  font-size: 1.2rem;
+  color: #8c8c8c;
+  opacity: 0.8;
+  margin-bottom: 4px;
+}
+
+.control__group input {
+  width: 22rem;
+  height: 2rem;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid rgb(54 54 54 / 30%);
+  color: #131313;
+  font-size: 1.3rem;
+  font-weight: 500;
+  padding: 5px 0;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.control__group input::placeholder {
+  color: #333;
+  font-size: 13px;
+  opacity: 1;
+}
+
+.control__group input:focus {
+  border-bottom-color: #e3b873;
+}
+
+/* Checkbox and button  */
+.control__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.3rem;
+  color: #131313;
+  cursor: pointer;
+}
+
+.control__checkbox input {
+  accent-color: #e3b873;
+  width: 18px;
+  height: 18px;
+}
+
+.control__submit {
+  width: 200px;
+  height: 51px;
+  font-family: "Nunito Sans", serif;
+  font-weight: 400;
+  background-color: #e3b873;
+  color: #fff;
+  border: none;
+  text-transform: uppercase;
+  border-radius: 2px;
+  font-size: 1.3rem;
+  line-height: 204%;
+  letter-spacing: 0;
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* .control__form .btn--yellow:hover {
+  background-color: #d5a55f;
+  transform: translateY(-2px);
+} */
+
+/* ================================================================================================================== */
+
+/* =================================================== TYPES OF REPAIR SECTION ====================================== */
+
+.types {
+  background-color: #fff;
+  text-align: center;
+  padding: 25px 0;
+}
+
+/* Title and icon  */
+.types__title {
+  font-family: "Yeseva One", serif;
+  font-size: 2rem;
+  color: #131313;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.types__icon {
+  margin-bottom: 50px;
+}
+
+/* Cards wrapper  */
+.types__cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+
+  /* margin-top: -150px; */
+  padding-bottom: 25rem;
+}
+
+/* Single card  */
+.type-card {
+  position: relative;
+  width: 39.2rem;
+
+  /* height: 32.10rem; */
+  background-color: #fff;
+  box-shadow: 10px 20px 20px rgb(0 0 0 / 3%);
+  border-radius: 0;
+  overflow: visible;
+  text-align: left;
+}
+
+/* Card image  */
+.type-card__img {
+  width: 100%;
+  height: 42.1rem;
+  object-fit: cover;
+  display: block;
+  position: relative;
+  z-index: 1;
+}
+
+/* White content block  */
+.type-card__content {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2.5rem 0 0;
+
+  /* padding-top: 2.50rem; */
+  gap: 0;
+
+  /* margin: -15rem auto 0; */
+
+  /* margin-top: -15rem; */
+  box-shadow: 0 15px 25px rgb(0 0 0 / 8%);
+  min-height: 330px;
+  z-index: 2;
+  width: 84.2%;
+
+  /* border: 2px solid rebeccapurple; */
+  position: absolute;
+  bottom: -48.7%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Title  */
+.type-card__title {
+  font-family: "Yeseva One", serif;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  margin-top: -5px;
+
+  /* color: #363636; */
+  color: rgb(54 54 54 / 100%);
+  text-align: left;
+  font-weight: 400;
+  line-height: 139%;
+  padding-left: 32px;
+}
+
+/* List  */
+.type-card__list li {
+  font-size: 1.4rem;
+  line-height: 204%;
+  font-weight: 400;
+  font-family: "Nunito Sans", sans-serif;
+  letter-spacing: 0;
+  list-style-position: inside;
+  text-align: left;
+  color: rgb(149 149 149 / 100%);
+
+  /* margin-bottom: 1rem; */
+  padding-left: 32px;
+}
+
+/* Button  */
+.type-card__btn {
+  display: block;
+  width: 69%;
+  height: 5.4rem;
+  background-color: #e3b873;
+  color: #fff;
+  font-family: "Yeseva One", serif;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+
+  /* align-items: flex-; */
+  box-shadow: 5px 10px 10px rgb(227 184 115 / 30%);
+  transition: transform 0.2s ease;
+  margin-top: auto;
+}
+
+.type-card__btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ================================================== MEASUREMENT SECTION ================================ */
+
+.measurement {
+  /* display: flex; */
+  padding: 4rem 5rem;
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(to right, #fff 75%, rgb(255 255 255 / 80%));
+  background-color: #fff;
+  overflow: hidden;
+  margin-top: 3rem;
+}
+
+.measurement__container {
+  display: flex;
+
+  /* background: linear-gradient(to right, #ffffff 75%, rgba(255,255,255,0.8)); */
+  position: relative;
+
+  /* flex: 0 0 40rem; */
+
+  /* justify-content: space-between; */
+  justify-content: center;
+  align-items: center;
+  gap: 21rem;
+
+  /* padding: 8rem 0; */
+  z-index: 2;
+  width: 100%;
+}
+
+.measurement::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4rem;
+  bottom: 4rem;
+  width: 100%;
+  background: url("images/Building.png") no-repeat left center;
+  background-size: contain;
+  opacity: 0.9;
+  z-index: 0;
+
+  /* background-color: red; */
+}
+
+/* ===== LEFT SIDE: sterps ======= */
+
+.measurement__steps {
+  /* flex: 1; */
+  display: flex;
+  flex-direction: column;
+  gap: 10.2rem;
+  justify-content: center;
+  align-items: flex-start;
+  width: 375px;
+  margin-left: auto;
+
+  /* border: 5px solid black; */
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+
+  /* max-width: 36rem; */
+
+  /* padding-left: 40rem; */
+  position: relative;
+}
+
+.step__number {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  background-color: #e3b873;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Yeseva One", serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  flex-shrink: 0;
+  border: 8px solid rgb(255 255 255 / 100%);
+  box-shadow: 0 5px 15px 0 rgb(227 184 115 / 15%);
+  position: relative;
+}
+
+.step__number::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -10.2rem;
+  top: 100%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 15rem;
+  background-color: #e3b873;
+  opacity: 0.4;
+}
+
+.step:last-child .step__number::after {
+  display: none;
+}
+
+.step__text {
+  color: rgb(54 54 54 / 90%);
+  font-size: 1.4rem;
+  line-height: 1.5;
+}
+
+/* ===== RIGHT SIDE: form ======  */
+
+.measurement__form  {
+  /* flex: 1; */
+  background-color: #131313;
+  color: #fff;
+  padding: 4rem;
+/* width: 100%; */
+  /* max-width: 40rem; */
+  width: 50.6rem;
+  height: 50.9rem;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  /* align-items: flex-start; */
+  /* gap: 4.8rem; */
+
+}
+
+.measurement__form form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+}
+
+.measurement__title {
+  font-family: "Yeseva One", serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 3rem;
+  align-self: center;
+}
+
+
+
+.measurement__group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  /* gap: 4.80rem; */
+}
+
+.measurement__group label {
+  font-size: 1.2rem;
+  color: rgb(255 255 255 / 70%);
+}
+
+.measurement__group input {
+  padding: 0.8rem 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgb(255 255 255 / 30%);
+  color: #fff;
+  font-size: 1.4rem;
+  width: max-content;
+  /* gap: 40px; */
+
+  /* margin-bottom: 4.80rem; */
+}
+
+.measurement__group input::placeholder {
+  color: rgb(255 255 255 / 50%);
+}
+
+.measurement__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1.1rem;
+  color: #fff;
+  /* align-self: flex-start; */
+}
+
+.measurement__checkbox input[type="checkbox"] {
+  accent-color: #e3b873;
+  width: 18px;
+  height: 18px;
+}
+
+.measurement-btn {
+  background-color: #e3b873;
+  color: #fff;
+  border: none;
+  padding: 1.2rem;
+  font-family: "Yeseva One", serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgb(0 0 0 / 20%);
+  transition: background-color 0.3s ease;
+  align-self: flex-end;
+  /* display: inline-block; */
+}
+
+/* .measurement__form .btn--yellow:hover {
+  background-color: #d3a86e;
+} */
+
+.icon-help {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: max-content;
+  margin-left: auto;
+  margin-right: 150px;
+
+  /* margin-right: clamp(0px, 5vw, 150px); */
+
+  /* padding-right: 150px; */
+  padding: 1.5rem;
+}
+
+.icon-help image {
+  width: 72px;
+  height: 72px;
+}
+
+.icon-help__text {
+  font-size: 1.8rem;
+  font-family: "Nunito Sans", sans-serif;
+  color: rgb(227 184 115 / 100%);
+  margin-left: 1rem;
+
+  /* align-self: center; */
+}
+
+/* ============================================================================================= */
+
+/* =================================== OUR CLIENTS SECTION ===================================== */
+.clients {
+  background-color: #fff;
+  padding: 8rem 0;
+  position: relative;
+}
+
+/* --------- Container -------  */
+.clients__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  /* grid-area: 6rem; */
+}
+
+/* ---------- Header block -------- */
+.clients__header {
+  text-align: center;
+  max-width: 60rem;
+  margin: 0 auto;
+}
+
+.clients__title {
+  font-family: "Yeseva One", serif;
+  font-size: 2.4rem;
+  color: #131313;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.clients__icon img {
+  width: 114px;
+  height: 27.6px;
+  margin-bottom: 2.4rem;
+}
+
+.clients__subtitle {
+  font-size: 1.8rem;
+  color: #555;
+  line-height: 1.6;
+  opacity: 0.8;
+  margin-bottom: 3.9rem;
+  font-weight: 400;
+}
+
+/* -------- Clients grid ---------  */
+.clients__grid {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  padding-bottom: 30rem;
+}
+
+/* --------- Single Client Card ---------  */
+.client {
+  background-color: #fff;
+  box-shadow: 0 5px 20px rgb(0 0 0 / 10%);
+  border-radius: 2px;
+  padding: 3rem 2.5rem 7rem;
+  max-width: 35rem;
+  display: flex;
+  flex-direction: column;
+
+  /* justify-content: space-between; */
+  position: relative;
+  height: max-content;
+
+  /* height: 428px; */
+}
+
+/* --------- Client Header ---------------  */
+.client__header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.client__photo {
+  width: 7.6rem;
+  height: 7.6rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.client__name {
+  font-family: "Yeseva One", serif;
+  font-size: 1.6rem;
+  color: #131313;
+}
+
+/* -------- Client Text -------  */
+.client__text {
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 400;
+  font-size: 1.3rem;
+  color: rgb(149 149 149 / 100%);
+  line-height: 180%;
+
+  /* opacity: 0.9; */
+  margin-bottom: 5px;
+}
+
+/* -------- Stats (bottom badges) -------- */
+.client__stats {
+  position: absolute;
+  width: 80%;
+  bottom: -2.7rem;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  background-color: #e3b873;
+  padding: 1.5rem 0.5rem;
+  box-shadow: 0 10px 20px rgb(227 184 115 / 25%);
+}
+
+.client__stat  {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+  /* width: 90px; */
+  /* height: 100%; */
+}
+
+/* .client__stat:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2px;
+  height: 100%;
+  background-color: rgb(255 255 255 / 40%);
+} */
+
+.client__stats::before {
+  content: "";
+  position: absolute;
+  left: 50%; 
+  top: 0;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background-color: rgb(255 255 255 / 40%);
+}
+
+
+.client__stat span {
+  font-family: "Yeseva One", serif;
+  color: #fff;
+  font-size: 1.4rem;
+  text-transform: uppercase;
+}
+
+/* ======================================================================================== */
+
+/* ==================================== FOOTER FORM ======================================= */
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background:
+    linear-gradient(to bottom, rgb(24 24 24 / 95%), rgb(24 24 24 / 80%)),
+    url("images/background-footer.png");
+  position: relative;
+
+  /* padding-top: 225.50px; */
+  padding-top: calc(225.5px + (1500px - 100vw) * 0.05);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: multiply;
+  z-index: 3;
+}
+
+/* .footer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+} */
+
+/* .footer img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+} */
+
+.footer__form-section {
+  /* background-color: rgba(24, 24, 24, 1); */
+
+  /* background: #131313; */
+  background-color: #131313;
+
+  /* max-width: 700px; */
+  width: 61%;
+  height: 44.53rem;
+  padding: 60px 20px;
+  position: absolute;
+
+  /* bottom: 50%; */
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+}
+
+.footer__form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer__form-title {
+  /* text-align: center; */
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 133%;
+  color: #fff;
+  font-family: "Yeseva Ones", sans-serif;
+  text-transform: uppercase;
+
+  /* margin-bottom: 4rem; */
+}
+
+.footer__form {
+  /* background: #131313; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  /* align-items: center; */
+
+  /* margin: 0 auto; */
+  width: 100%;
+  max-width: 52rem;
+  gap: 4rem;
+}
+
+.footer__form-row {
+  color: rgb(255 255 255 / 100%);
+  display: flex;
+
+  /* flex-direction: column; */
+  gap: 3rem;
+  align-items: flex-start;
+
+  /* margin-bottom: 2.50rem; */
+}
+
+.footer__input-group--full {
+  display: flex;
+
+  /* align-self: flex-start; */
+
+  /* flex: 1; */
+
+  /* width: 100%; */
+}
+
+.footer__input-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  /* align-items: flex-start; */
+  gap: 5px;
+  flex: 1;
+}
+
+.footer__input-group input {
+  /* width: 100%; */
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgb(255 255 255 / 15%);
+  padding: 0.8rem 0;
+  color: #fff;
+  font-size: 1.4rem;
+  outline: none;
+}
+
+.footer__input-group input::placeholder {
+  color: rgb(255 255 255 / 100%);
+
+  /* color: red; */
+}
+
+.footer__input-group label {
+  color: rgb(255 255 255 / 50%);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 164%;
+  letter-spacing: 0;
+}
+
+.footer__input-group input:focus {
+  border-bottom-color: rgb(255 255 255 / 100%);
+}
+
+.footer__checkbox-wrapper {
+  color: rgb(255 255 255 / 100%);
+  display: flex;
+
+  /* flex-direction: column; */
+  justify-content: center;
+  font-size: 1.4rem;
+  align-self: center;
+  gap: 1rem;
+}
+
+.footer__checkbox-wrapper input {
+  width: 18px;
+  height: 18px;
+  accent-color: rgb(227 184 115 / 100%);
+}
+
+/* .footer__checkbox {
+    color: red;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 2.50rem 0;
+}
+
+.footer__checkbox label {
+    color: #FFFFFF;
+    font-size: 1.40rem;
+    opacity: 0.7;
+} */
+
+.footer__submit-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 12px 40px;
+  background: #e3b873;
+  color: #fff;
+  font-size: 1.4rem;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer__submit-btn:hover {
+  background-color: #d2a463;
+}
+
+/* ======================================== CONTACT SECTION ==================================== */
+
+.footer__contact-section {
+  /* background: #131313; */
+  padding: 50px 0;
+  text-align: center;
+}
+
+.footer__contact-text {
+  color: rgb(227 184 115 / 100%);
+  font-size: 2rem;
+  font-family: "Yeseva Ones", sans-serif;
+  font-weight: 400;
+  line-height: 139%;
+  margin-bottom: 2.6rem;
+  text-transform: uppercase;
+  opacity: 0.9;
+  margin-top: 50px;
+}
+
+/* --- SOCIAL ICONS ---  */
+
+.footer__socials {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 4.3rem;
+}
+
+.footer__social-link img {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer__social-link img:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+/* ================================================================================ */
+
+/* ===================================  MAP SECTION =============================== */
+
+.footer__map-section {
+  width: 64.23%;
+}
+
+.footer__map-container {
+  width: 100%; /* теперь 1000px */
+
+  /* background-color: red; */
+  box-sizing: border-box;
+}
+
+.footer__map-wrapper img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+/* ===================================================================================== */
+
+/* ======================================== FOOTER NAVIGATION ========================== */
+
+.footer__nav-section {
+  background-color: #131313;
+  padding: 4rem 8.2rem;
+  width: 100%;
+}
+
+.footer__nav-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 6.5rem;
+}
+
+.footer__nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5rem;
+
+  /* padding-left: 50px; */
+}
+
+.footer__nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-family: "Nunito Sans", serif;
+  opacity: 0.8;
+  transition: 0.3s;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.footer__nav a:hover {
+  opacity: 1;
+}
+
+.footer__right-group a {
+  font-weight: 400;
+  font-size: 11px;
+  font-family: "Nunito Sans", sans-serif;
+  line-height: 100%;
+  color: rgb(227 184 115 / 90%);
+
+  /* background-color: red; */
+}
+
+.footer__right-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4.5rem;
+}
+
+.footer__yellow-text.footer__yellow-text {
+  color: rgb(227 184 115 / 90%);
+  opacity: 0.8;
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 400;
+  /* background-color: red; */
+}
+
+.footer__yellow-text:hover {
+  color: rgb(227 184 115 / 100%);
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.footer__right-group .footer__nav-phone {
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+
+  /* color: red  ; */
+}
+
+.footer__nav-phone:hover {
+  color: rgb(227 184 115 / 100%);
+  transform: scale(1.2);
+}
+
+.footer__call-btn {
+  /* padding: 1.5rem 2.5rem; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #e3b873;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 1.4rem;
+  transition: 0.3s;
+}
+
+.footer__call-btn:hover {
+  background: #d2a463;
+}
